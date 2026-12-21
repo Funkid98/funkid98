@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on **Nutrition Intelligence** – an AI-powered nutrition tracking and analytics project.<br><br>🤝 I’m looking to collaborate on **Data Science, Machine Learning, and AI projects**.<br><br>🫂 I’m looking for help with **NLP, dataset development, model training, and AI Engineering**.<br><br>🌱 I’m currently learning **Data Science, Machine Learning, Deep Learning, NLP, and Transformer Models**.<br><br>💬 Ask me about **Python, SQL, Data Analysis, Machine Learning, and Computer Vision**.<br><br>⚡ Fun fact: I'm also a filmmaker and video editor who loves music and creative storytelling.
+🔭 I’m currently working on **Nutrition Intelligence** – an AI-powered nutrition tracking and analytics project.<br><br>🤝 I’m looking to collaborate on **Data Science, Machine Learning, and AI projects**.<br><br>🫂 I’m looking for help with **NLP, dataset development, model training, and AI Engineering**.<br><br>🌱 I’m currently learning **Data Science, Machine Learning, Deep Learning, NLP, and Transformer Models**.<br><br>💬 Ask me about **Python, SQL, Data Analysis, Machine Learning**.<br><br>⚡ Fun fact: I'm also a filmmaker and video editor who loves music and creative storytelling.
 
 
 ## 🌐 Socials:
